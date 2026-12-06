@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="style.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fomantic-ui/2.9.4/semantic.min.css">
+</head>
+<body>
+<header>
+
+</header>
+
+<nav class="navbar">
+     <a href="index.html">Home page <br></a>
+     <a href="reading.html" > About Books! <br> </a>
+     <a href="cosplay.html"> About Cosplay! <br></a>
+    <a href="art.html"> About Art !</a>
+    <a href="form.html">Contact Me!</a>
+    <a href="philosophy.html">Philosophy</a>
+    <a href="english.html">English Literature</a>
+ </nav>
+
+    <main>
+
+<body>
+    <div id="formcontainer">
+      <header>
+        <p>If you have any inquiries and if you have a moment to answer a few questions!</p>
+      </header>
+      <main>
+        <section id="form">
+          <h2>Reach Out!</h2>
+
+          <form action="process.html" method="get" id="booking">
+            <div class="form-row">
+              <label for="contactname">Name</label>
+              <input
+                type="text"
+                name="contactname"
+                id="contactname"
+                autofocus
+                required
+                pattern="[A-Z][a-z]+( [A-Z][a-z]+)*"
+                title="Please enter a valid name starting with a capital letter followed by lowercase letters"
+              >
+            </div>
+
+            <div class="form-row">
+              <label for="contactemail">Email</label>
+              <input 
+              type="email"
+              name="contactemail"
+              id="contactemail"
+              required
+              pattern=""
+              title="Please enter a valid email address"
+              >
+            </div>
+
+            <p>Did you learn anything from my website?</p>
+            <input type="radio" name="licence" id="yes" value="yes">
+            <label for="yes">Yes</label><br>
+            <input type="radio" name="licence" id="no" value="no">
+            <label for="no">No</label>
+            <p>If yes, what was it?</p>
+            <textarea name="details" id="details" rows="8" cols="60"></textarea>
+
+            <p>Are you leaving with any book recommendations?</p>
+            <input type="radio" name="licence" id="yes" value="yes">
+            <label for="yes">Yes</label><br>
+            <input type="radio" name="licence" id="no" value="no">
+            <label for="no">No</label>
+
+            <p>Had you ever heard of cosplay before?</p>
+            <input type="radio" name="licence" id="yes" value="yes">
+
+            <label for="yes">Yes</label><br>
+            <input type="radio" name="licence" id="no" value="no">
+            <label for="no">No</label>
+
+            <div class="form-row">
+                <p>Which book series mentioned stood out the most to you?</p>
+              <label for="book">Series </label>
+              <select name="book" id="book">
+                <option value="none"></option>
+                <option value="ouabh"><i>Once Upon a Broken Heart</i></option>
+                <option value="redrising"><i>Red Rising</i></option>
+                <option value="acotar"><i>A Court of Thornes and Roses</i></option>
+                <option value="thesecrethistory"><i>The Secret History</i></option>
+                <option value="acotar"><i>Wuthering Heights</i></option>
+                <option value="acotar"><i>Frankenstein</i></option>
+                
+              </select>
+            </div>
+
+            <div class="form-row">
+              <label for="age">How old are you?</label><br>
+              <input 
+              type="number"
+              name="age"
+              id="age"
+              min="17"
+              max="80"
+              required
+              title="Please enter a valid age between 17 and 80"
+              >
+            </div>
+
+            <div class="form-row">
+              <label for="date">What date is it today?</label><br>
+              <input 
+              type="date"
+              name="date"
+              id="date"
+              required
+              title="Pleasew enter a date"
+              >
+            </div>
+
+            
+
+            <p>If you have any other questions or thoughts you'd like to share, please let me know below!</p>
+            <textarea name="details" id="details" rows="8" cols="60"></textarea>
+
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+          </form>
+        </section>
+        <section id="image">
+          <figure>
+            <img src="images/darkbookcase.jpeg" alt="Bookshelf" class="ui fluid image">
+            <figcaption>A Book Store</figcaption>
+          </figure>
+        </section>
+      </main>
+    </div>
+
+
+
+
+
+
+    </main>
+    
+</body>
+</html>
